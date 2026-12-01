@@ -29,7 +29,18 @@ Haut de gamme et luxe. **Fait main, à l'unité, par un seul artisan du début �
 - **Placage** : les modèles en MDF plaqué chêne (Soho, Arcade, Trocadéro, Mont Blanc, City, Éos, Eiffel, Alpha, Beaubourg) se font aussi en placage érable, sans supplément. Les modèles en érable massif d'origine n'existent pas en placage érable (26/11).
 - **Boîtes élasthanne** : sans supplément sur Loft, Élégance, Chambord, Soho, Arcade, Rustic, Castel, Manoir, Louis-Philippe, Mont Blanc et Trocadéro ; impossibles sur les autres modèles (26/11).
 - **Trocadéro** : la finition brossée est aussi proposée avec le mélèze massif (26/11).
-- **Soho** : pas d'érable massif (erreur corrigée le 27/11) ; placage chêne ou érable, sans supplément.
+- **Érable massif en option** (01/12, annule la correction du 27/11) sur les 9 modèles en placage d'origine, mêmes prix dans les deux onglets pour les tailles communes, 3,10 m français sur demande. Mêmes règles que le mélèze : impossible avec la laque, le placage érable et les finitions sur chêne.
+
+  | Modèles | 2,10–2,30 m | 2,40 m | 2,60 m | 2,80 m | 10 pieds | 12 pieds |
+  |---|---|---|---|---|---|---|
+  | City, Éos | 1 000 € | | | | | |
+  | Soho | 1 330 € | 1 440 € | 1 560 € | | | |
+  | Eiffel, Alpha | 800 € | | | | | |
+  | Beaubourg (cadre en érable massif) | 700 € | | | | | |
+  | Arcade | 1 520 € | 1 640 € | 1 760 € | 1 880 € | 2 400 € | 2 700 € |
+  | Trocadéro | 800 € | | | | | |
+  | Mont Blanc | 1 000 € | 1 120 € | 1 260 € | 1 400 € | 2 100 € | 2 400 € |
+- **Soho mixte** : chêne et mélèze à 1 330 € en 2,10 et 2,30 m (modifié par l'équipe dans le Sheet, relu le 01/12).
 - **Châssis** : bois massif intégral ou métallique selon la taille. Longerons métalliques sur les grands formats.
 - **Finitions** : bois naturel, vernis mat, satiné ou brillant, laque (tout RAL), patine, incrustations, marqueterie.
 - **Plateau table** (option) : bois assorti, verre trempé fumé ou clair, céramique, mixte. Allonge sur demande.

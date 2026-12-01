@@ -70,6 +70,9 @@ footer{display:flex;justify-content:space-between;font-size:9px;color:var(--doux
 .etape .num{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--doux)}
 .etape h2{margin:4px 0 8px}
 .etape p{font-size:11px;color:var(--gris);line-height:1.55}
+.etape.inverse{grid-template-columns:1fr 240px}
+.etape.inverse img{order:2}
+.etape.inverse div{order:1;padding:20px 0 16px 24px}
 .sign{font:italic 13px/1.4 'EB Garamond',serif;color:var(--noir);margin-top:auto;padding-top:16px}
 """
 
@@ -214,7 +217,7 @@ ETAPES = [
 
 def histoire(g, page):
     etapes = "".join(
-        f'<section class="etape"><img class="{"bas" if i == 1 else ""}" src="img/{img}"><div><span class="num">0{i}</span><h2>{titre}</h2>'
+        f'<section class="etape{" inverse" if i % 2 == 0 else ""}"><img class="{"bas" if i == 1 else ""}" src="img/{img}"><div><span class="num">0{i}</span><h2>{titre}</h2>'
         f'<p>{texte}</p></div></section>' for i, (img, titre, texte) in enumerate(ETAPES, start=1))
     return html(f"""{tete(g)}
 <p class="sur">Fabrication</p>

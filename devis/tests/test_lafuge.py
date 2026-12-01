@@ -219,7 +219,7 @@ def test_fiches_techniques():
     assert cadre[1] == "Érable sycomore massif"
     assert L.option_bois(loft, cadre) == "Chêne massif ou mélèze massif ; noyer sur demande"
     soho = next(f for f in L.fiches_mixte() if f.nom == "SOHO")
-    assert L.option_bois(soho, next(e for e in soho.technique if e[0] == "Cadre")) == "Chêne massif ou mélèze massif"
+    assert L.option_bois(soho, next(e for e in soho.technique if e[0] == "Cadre")) == "Chêne massif ou mélèze massif ou érable massif"
     bandes = [o for o in loft.options if o.groupe == L.BANDES_INIT]
     assert len(bandes) == 3 and all(o.choix == "Un seul par groupe" for o in bandes)
     assert L.DRAP["français"] == "Simonis 330 inclus"
@@ -245,7 +245,6 @@ def test_retouches_du_26_11():
             interdits = {"CITY · ÉOS", "EIFFEL · ALPHA", "BEAUBOURG", "COMPÉTITION", "HARMONIE NOYER", "HARMONIE ÉRABLE"}
             assert valeurs == ({L.IMP} if f.nom in interdits else {0}), (f.nom, valeurs)
     soho = [f for f in toutes if f.nom == "SOHO"]
-    assert all("Érable massif" not in {o.nom for o in f.options} for f in soho)
 
 
 def test_retouches_du_27_11():
@@ -258,6 +257,27 @@ def test_retouches_du_27_11():
         if f.jeu == "mixte" and f.nom in {"CHAMBORD", "COMPÉTITION"}:
             assert {L.JEU_SNOOKER, L.JEU_RUSSE} <= set(jeux), f.nom
 
+
+
+def test_erable_massif_du_01_12():
+    for f in L.fiches_mixte() + L.fiches_francais():
+        noms = {o.nom: o for o in f.options}
+        erable = noms.get("Cadre en érable massif" if f.nom == "BEAUBOURG" else L.ERABLE)
+        if f.nom not in L.PRIX_ERABLE:
+            assert erable is None or f.nom not in L.MODELES_PLACAGE, f.nom
+            continue
+        assert erable is not None, f.nom
+        for t, v in L.PRIX_ERABLE[f.nom].items():
+            if t in erable.prix and erable.prix[t] != L.NP:
+                assert erable.prix[t] == v, (f.nom, t)
+        if f.jeu == "français" and f.nom in ("ARCADE", "MONT BLANC"):
+            assert erable.prix["3,10 m"] == L.SD
+        for o in f.options:
+            if o.groupe == "Finition" and o.conditions.startswith("Sur chêne") or o.groupe in ("Laque", "Placage"):
+                assert erable.nom in o.exclut, (f.nom, o.nom)
+    soho = next(f for f in L.fiches_mixte() if f.nom == "SOHO")
+    assert L.option_bois(soho, next(e for e in soho.technique if e[0] == "Cadre")) == \
+        "Chêne massif ou mélèze massif ou érable massif"
 
 if __name__ == "__main__":
     for nom, f in list(globals().items()):

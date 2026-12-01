@@ -17,7 +17,7 @@ Réglés : boîtes élasthanne sans supplément sur la liste du 26/11 ; pièteme
 
 ## Page de devis : tranché le 27/11
 - **10 et 12 pieds** : le client choisit le jeu, snooker ou pyramide russe (il arrive en général avec son idée). Libellés : « Jeu snooker » et « Jeu pyramide russe ». Jamais « Bandes de snooker » ni « Bandes de billard russe ».
-- **Soho** : pas d'érable massif (erreur du 26/11). Tous les modèles en placage chêne d'origine existent aussi en placage érable : Soho, Arcade, Trocadéro, Mont Blanc, City, Éos, Eiffel, Alpha, Beaubourg.
+- **Placage et érable massif** : les modèles en placage chêne d'origine (Soho, Arcade, Trocadéro, Mont Blanc, City, Éos, Eiffel, Alpha, Beaubourg) existent en placage érable sans supplément, et en érable massif en option (prix du 01/12 dans `gammes/lafuge.md`).
 - **Origine du contact** : liste validée.
 
 ## Contradictions tranchées

@@ -182,12 +182,45 @@ def ajouter_placage(f, tailles):
     f.options.insert(i, placage(f, tailles))
 
 
+# 01/12 : les modèles en placage d'origine se font aussi en érable massif (corrige le 27/11). Prix TTC donnés par
+# la direction ; mêmes prix dans les deux onglets pour les tailles communes ; 3,10 m français : sur demande.
+ERABLE = "Érable massif"
+PRIX_ERABLE = {
+    "CITY · ÉOS": {"2,10 m": 1000, "2,30 m": 1000},
+    "SOHO": {"2,10 m": 1330, "2,30 m": 1330, "2,40 m": 1440, "2,60 m": 1560},
+    "EIFFEL · ALPHA": {"2,10 m": 800, "2,30 m": 800},
+    "BEAUBOURG": {"2,10 m": 700, "2,30 m": 700},
+    "ARCADE": {"2,10 m": 1520, "2,30 m": 1520, "2,40 m": 1640, "2,60 m": 1760, "2,80 m": 1880,
+               "10 pieds": 2400, "12 pieds": 2700},
+    "TROCADÉRO": {"2,10 m": 800, "2,30 m": 800},
+    "MONT BLANC": {"2,10 m": 1000, "2,30 m": 1000, "2,40 m": 1120, "2,60 m": 1260, "2,80 m": 1400,
+                   "10 pieds": 2100, "12 pieds": 2400},
+}
+
+
+def ajouter_erable(f, tailles):
+    """Insère l'érable massif après les autres essences, avec les mêmes règles que le mélèze."""
+    meleze = next(o for o in f.options if o.groupe == "Essence" and "mélèze" in o.nom.lower())
+    nom = meleze.nom.replace("mélèze", "érable").replace("Mélèze", "Érable")
+    prix = {t: (PRIX_ERABLE[f.nom].get(t, SD) if t in tailles else NP) for t in TAILLES[f.jeu]}
+    i = max(k for k, o in enumerate(f.options) if o.groupe == "Essence") + 1
+    f.options.insert(i, Option("Essence", nom, prix, exclut=meleze.exclut, choix=meleze.choix,
+                               conditions=meleze.conditions, note="Ajouté le 01/12"))
+    for o in f.options:
+        refs = [r.strip() for r in o.exclut.split(";") if r.strip()]
+        sur_chene = o.groupe == "Finition" and o.conditions.startswith("Sur chêne")
+        if (meleze.nom in refs or sur_chene) and nom not in refs:
+            o.exclut = " ; ".join(refs + [nom])
+
+
 def retouches_26_11(fiches):
     """Retouches du 26/11 sur les fiches construites : placage érable, brossée du Trocadéro.
 
-    27/11 : le Soho n'existe pas en érable massif (ajout du 26/11 retiré)."""
+    01/12 : érable massif en option sur les modèles en placage d'origine."""
     for f in fiches:
         tailles = [t for t, v in next(iter(f.modeles.values())).items() if v not in (NP, IMP)]
+        if f.nom in PRIX_ERABLE:
+            ajouter_erable(f, tailles)
         if f.nom in MODELES_PLACAGE:
             ajouter_placage(f, tailles)
         if f.nom == "TROCADÉRO":
@@ -326,7 +359,7 @@ def option_bois(fiche, element):
             chiffrees.append(essence)
         elif SD in valeurs:
             demande.append(essence)
-    ordre = {CHENE: 0, MELEZE: 1, NOYER: 2}
+    ordre = {CHENE: 0, MELEZE: 1, "Érable massif": 2, NOYER: 3}
     chiffrees.sort(key=lambda e: ordre.get(e, 9))
     if not chiffrees and not demande:
         return None
@@ -370,7 +403,8 @@ def fiches_mixte():
     f = Fiche("SOHO", J, {}, "MDF plaqué chêne")
     f.modeles = {"Soho": prix_modele(J, {"2,10 m": 5400, "2,30 m": 6100, "2,40 m": 7600, "2,60 m": 8100})}
     f.options = (jeux_mixte(f, T, False)
-                 + essences(f, T, [1320, 1440, 1560], [1320, 1440, 1560], None, base_chene=True)
+                 # Chêne et mélèze 2,10–2,30 m : 1 330 €, corrigé par l'équipe dans le Sheet (relu le 01/12).
+                 + essences(f, T, [1330, 1440, 1560], [1330, 1440, 1560], None, base_chene=True)
                  + finitions(f, T, [700, 810, 920], [700, 810, 920], [300, 400, 500], base_chene=True)
                  + teinte(f, T) + [laque(f, T, [1600, 1700, 1800]),
                                    Option("Liseré", LISERE_ALU, colonnes(J, T, [900, 900, 900]), doc=LISERE_ALU,
@@ -973,6 +1007,9 @@ CORRECTIONS_TTC = [
     ("mixte", "COMPÉTITION", PARCHEMIN, [1000, 1120, 1240, 1360], [1000, 1120, 1280, 1380]),
     ("mixte", "COMPÉTITION", BROSSEE, [1000, 1120, 1240, 1360], [1000, 1120, 1280, 1380]),
     ("mixte", "CHAMBORD", CHENE, [1220, 1420, 1620, 1820], [1220, 1440, 1660, 1870]),
+    # 01/12 : modifié par l'équipe dans le Sheet (Soho mixte, 2,10–2,30 m).
+    ("mixte", "SOHO", CHENE, [1320, 1440, 1560], [1330, 1440, 1560]),
+    ("mixte", "SOHO", MELEZE, [1320, 1440, 1560], [1330, 1440, 1560]),
     ("français", "LOFT · ÉLÉGANCE", MELEZE, [700, 810], [700, 820]),
     ("français", "LOFT · ÉLÉGANCE", CHENE, [700, 810], [700, 820]),
     ("français", "LOFT · ÉLÉGANCE", PARCHEMIN, [700, 810], [700, 820]),

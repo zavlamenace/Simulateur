@@ -135,3 +135,7 @@ Fichiers : `devis/maquettes/finale/rendus/` ; générateur : `devis/maquettes/fi
 - **Page 2 Lafuge** : aspect du bloc histoire de la V1 (photo à gauche, panneau sable à droite), en quatre étapes : le bois brut, le billard brut, les finitions selon les choix du client, la pose du drap. Signature : « Trois générations de la famille Fitan au service du bois massif depuis 1946. »
 - **Réassurance validée** : « Inventeur du convertible en table, depuis 1985 » ; Lafuge : « Livré et installé par nos équipes ou notre réseau formé ».
 - **Photos à fournir** : détourées en table pour Design et Prestige ; détourées en jeu et en table pour Lafuge ; gros plans des points forts.
+
+## 01/12
+- Page 2 Lafuge en quinconce : bois brut (photo à gauche), atelier (à droite), laque (à gauche), drap découpé (à droite).
+- Bloc « ARGUMENTS DES CHOIX » de « Lafuge contenus » présenté comme les autres blocs : Ordre, Choix, Groupe, Texte imprimé sous la ligne, Source, Statut (liste déroulante).
