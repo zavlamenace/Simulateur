@@ -223,8 +223,7 @@ def retouches_26_11(fiches):
             ajouter_erable(f, tailles)
         if f.nom in MODELES_PLACAGE:
             ajouter_placage(f, tailles)
-        if f.nom == "TROCADÉRO":
-            brossee_sur_meleze(f)
+        brossee_sur_meleze(f)
         # 26/11 : « Exclut » et « Nécessite » ne citent que des options de la fiche (contrôle des règles du Sheet).
         noms = {o.nom for o in f.options} | {o.groupe for o in f.options} | {p[1] for p in plateaux(f.jeu)}
         for o in f.options:
@@ -234,11 +233,26 @@ def retouches_26_11(fiches):
 
 
 def brossee_sur_meleze(f):
-    """26/11 : sur le Trocadéro, la finition brossée est aussi proposée avec le mélèze massif."""
+    """La finition brossée se fait sur chêne ou sur mélèze massif (Trocadéro le 26/11, tous les billards le 02/12).
+
+    Seulement sur les fiches où le mélèze est réellement proposé."""
+    meleze = next((o for o in f.options if o.groupe == "Essence" and "mélèze" in o.nom.lower()), None)
+    if meleze is None or all(v in (NP, IMP) for v in meleze.prix.values()):
+        return
     for o in f.options:
         if o.nom == BROSSEE:
-            o.exclut = " ; ".join(x.strip() for x in o.exclut.split(";") if x.strip() != MELEZE)
-            o.conditions = "Sur chêne ou mélèze"
+            o.exclut = " ; ".join(x.strip() for x in o.exclut.split(";") if x.strip() and x.strip() != meleze.nom)
+            if o.necessite:
+                refs = [x.strip() for x in o.necessite.split(";") if x.strip()]
+                o.necessite = " ; ".join(refs + ([meleze.nom] if meleze.nom not in refs else []))
+                o.conditions = "Nécessite le chêne massif ou le mélèze massif"
+            else:
+                o.conditions = "Sur chêne ou mélèze"
+
+
+def matiere_de_base(base):
+    """Colonne « Matière de base » du bloc MODÈLES (02/12) : les modèles en placage chêne existent aussi en érable."""
+    return base if "ou érable" in base else base.replace("MDF plaqué chêne", "MDF plaqué chêne ou érable", 1)
 
 
 def teinte(f, tailles, speciale=True):
@@ -425,7 +439,7 @@ def fiches_mixte():
                  + teinte(f, T2) + [laque(f, T2, [1500]),
                                     Option("Liseré", LISERE_ALU, colonnes(J, T2, [650]), doc=LISERE_ALU,
                                            conditions="Liseré aluminium, ou bois gainé du drap du billard (rappel de couleur)")]
-                 + communs(f, T2, jeu2=[860], cuir=480, elasthanne=IMP, cadre_doc=False, pietement=IMP))
+                 + communs(f, T2, jeu2=[860], cuir=480, elasthanne=IMP, cadre_doc=False, pietement=INC))
     f.technique = [("Châssis", ACIER_60_60, ACIER_60_60, ACIER_60_60),
                    ("Cadre", *tech_massif("MDF plaqué chêne", "MDF")),
                    ("Pieds", *tech_massif("MDF plaqué chêne, 120 × 120 mm", "MDF")),
@@ -443,7 +457,7 @@ def fiches_mixte():
                  + teinte(f, T2) + [laque(f, T2, [1100]),
                                     Option("Liseré", LISERE_ALU, colonnes(J, T2, [650]), doc=LISERE_ALU,
                                            conditions="Liseré aluminium, ou bois gainé du drap du billard (rappel de couleur)")]
-                 + communs(f, T2, jeu2=[860], cuir=480, elasthanne=IMP, cadre_doc=False, pietement=IMP))
+                 + communs(f, T2, jeu2=[860], cuir=480, elasthanne=IMP, cadre_doc=False, pietement=INC))
     acier = "Acier laqué au RAL choisi par le client"
     f.technique = [("Châssis", ACIER_60_60, ACIER_60_60, ACIER_60_60),
                    ("Cadre", *tech_massif("MDF plaqué chêne", "MDF")),
@@ -469,7 +483,7 @@ def fiches_mixte():
                            exclut=f"Cadre en mélèze massif ; Cadre en chêne massif ; {REPERES} ; {TEINTE_SPECIALE} ; "
                                   f"{PARCHEMIN} ; {BROSSEE}",
                            conditions="Seul le liseré de couleur reste possible", doc=LAQUE)]
-                 + communs(f, T2, jeu2=[860], cuir=480, elasthanne=IMP, cadre_doc=False, pietement=IMP,
+                 + communs(f, T2, jeu2=[860], cuir=480, elasthanne=IMP, cadre_doc=False, pietement=INC,
                            liseré_doc=False))
     renommer_laque(f)
     f.technique = [("Châssis", ACIER_60_60, ACIER_60_60, ACIER_60_60),
@@ -616,7 +630,7 @@ def fiches_mixte():
                         Option("Teinte", TEINTE_INCLUSE, colonnes(J, T2, [INC], INC), choix="Un seul par groupe"),
                         Option("Teinte", TEINTE_SPECIALE, colonnes(J, T2, [IMP], IMP), choix="Un seul par groupe"),
                         Option("Laque", LAQUE, colonnes(J, T2, [IMP], IMP), note="Les Harmonie ne sont jamais laquées")]
-                     + communs(f, T2, liseré=None, jeu2=[860], cuir=INC, elasthanne=IMP))
+                     + communs(f, T2, liseré=None, jeu2=[860], cuir=INC, elasthanne=IMP, pietement=INC))
         f.technique = [("Mention", "Billard 100 % bois massif", "", ""),
                        ("Cadre", f"{princ} massif", "", ""), ("Pieds", f"{princ} massif", "", ""),
                        ("Traverses", f"{princ} massif", "", ""), ("Décor", f"Incrustations {inserts} massif", "", "")]
@@ -757,7 +771,7 @@ def fiches_francais():
                  + teinte(f, T23) + [laque(f, T23, [1500]),
                                      Option("Liseré", LISERE_ALU, colonnes(J, T23, [650]), doc=LISERE_ALU,
                                             conditions="Liseré aluminium, ou bois gainé du drap du billard (rappel de couleur)")]
-                 + communs(f, T23, a37=True, cadre_doc=False, pietement=IMP))
+                 + communs(f, T23, a37=True, cadre_doc=False, pietement=INC))
     f.technique = [("Châssis", ACIER_60_60, ACIER_60_60, ACIER_60_60),
                    ("Cadre", *tech_massif("MDF plaqué chêne", "MDF")),
                    ("Pieds", *tech_massif("MDF plaqué chêne, 120 × 120 mm", "MDF")),
@@ -773,7 +787,7 @@ def fiches_francais():
                  + teinte(f, T23) + [laque(f, T23, [1100]),
                                      Option("Liseré", LISERE_ALU, colonnes(J, T23, [660]), doc=LISERE_ALU,
                                             conditions="Liseré aluminium, ou bois gainé du drap du billard (rappel de couleur)")]
-                 + communs(f, T23, a37=True, cadre_doc=False, pietement=IMP))
+                 + communs(f, T23, a37=True, cadre_doc=False, pietement=INC))
     acier = "Acier laqué au RAL choisi par le client"
     f.technique = [("Châssis", ACIER_60_60, ACIER_60_60, ACIER_60_60),
                    ("Cadre", *tech_massif("MDF plaqué chêne", "MDF")),
@@ -799,7 +813,7 @@ def fiches_francais():
                            exclut=f"Cadre en mélèze massif ; Cadre en chêne massif ; {REPERES} ; {TEINTE_SPECIALE} ; "
                                   f"{PARCHEMIN} ; {BROSSEE}",
                            conditions="Seul le liseré de couleur reste possible", doc=LAQUE)]
-                 + communs(f, T23, a37=True, cadre_doc=False, pietement=IMP, liseré_doc=False))
+                 + communs(f, T23, a37=True, cadre_doc=False, pietement=INC, liseré_doc=False))
     renommer_laque(f)
     # Correction 25/11 : fiche technique reprise du pool (le document français copiait celle de City).
     f.technique = [("Châssis", ACIER_60_60, ACIER_60_60, ACIER_60_60),
@@ -872,7 +886,7 @@ def fiches_francais():
                       Option("Teinte", TEINTE_SPECIALE, colonnes(J, T23, [IMP], IMP), choix="Un seul par groupe"),
                       Option("Laque", LAQUE, colonnes(J, T23, [IMP], IMP), note="Les Harmonie ne sont jamais laquées")]
                      # Piètement démontable ajouté comme le pool (point interprété n° 3, validé le 25/11).
-                     + communs(f, T23, liseré=None, a37=True, pietement_doc=False))
+                     + communs(f, T23, liseré=None, a37=True, pietement_doc=False, pietement=INC))
         f.technique = [("Mention", "Billard 100 % bois massif", "", ""),
                        ("Châssis", ACIER_60_60, "", ""),
                        ("Cadre", f"{princ} massif", "", ""), ("Pieds", f"{princ} massif", "", ""),
@@ -1007,6 +1021,9 @@ CORRECTIONS_TTC = [
     ("mixte", "COMPÉTITION", PARCHEMIN, [1000, 1120, 1240, 1360], [1000, 1120, 1280, 1380]),
     ("mixte", "COMPÉTITION", BROSSEE, [1000, 1120, 1240, 1360], [1000, 1120, 1280, 1380]),
     ("mixte", "CHAMBORD", CHENE, [1220, 1420, 1620, 1820], [1220, 1440, 1660, 1870]),
+    # 02/12 : piètement démontable inclus sur les Harmonie (document : 410 €).
+    ("mixte", "HARMONIE NOYER", PIET_DEM, "dans le document, absent de nos données", None),
+    ("mixte", "HARMONIE ÉRABLE", PIET_DEM, "dans le document, absent de nos données", None),
     # 01/12 : modifié par l'équipe dans le Sheet (Soho mixte, 2,10–2,30 m).
     ("mixte", "SOHO", CHENE, [1320, 1440, 1560], [1330, 1440, 1560]),
     ("mixte", "SOHO", MELEZE, [1320, 1440, 1560], [1330, 1440, 1560]),

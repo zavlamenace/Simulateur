@@ -93,7 +93,12 @@ Voir `connaissances/arguments.md` (logique de sélection, règles de rédaction,
 - **Teinte** : « teinte incluse » ou « teinte spéciale » (+600 €, dessus +250 €) ; pas de teinte spéciale sur Harmonie.
 - **Harmonie** : configuration unique (essence principale + incrustations de l'autre), entrées de poche cuir incluses, ni laque ni bicolore.
 - **Plateau** : au choix, indépendant du billard. Simple (990 €, toutes teintes) en 2,10 et 2,30 m ; encastré (creusé à l'endroit des poches) en chêne ou érable, finitions, laqué, mélèze, noyer plaqué ; 3 parties de série dès 2,40 m ; verre et bois ou céramique et bois toujours sur un encastré ; rallonge 50 cm jamais incluse, 2,10 et 2,30 m seulement. Pas de plateau sur Compétition et Chambord.
-- **Démontage** (cadre, piètement : 410 €) : pour les pièces d'accès difficile. Piètement démontable impossible sur Arcade, Trocadéro, Mont Blanc, City, Éos, Eiffel, Alpha et Beaubourg.
+- **Démontage** (cadre, piètement : 410 €) : pour les pièces d'accès difficile. Piètement démontable (02/12, mixte et français) :
+  - **inclus** : City, Éos, Eiffel, Alpha, Beaubourg, Harmonie, Compétition, Chambord ;
+  - **en option (410 €)** : Loft, Élégance, Soho, Rustic, Castel, Louis-Philippe, Manoir ;
+  - **impossible** : Arcade, Trocadéro, Mont Blanc.
+- **Finition brossée** (02/12) : sur chêne massif ou sur mélèze massif, pour tous les billards qui proposent le mélèze ; la finition parchemin, patine ou cérusée reste réservée au chêne.
+- **Matière de base** (bloc MODÈLES) : « MDF plaqué chêne ou érable » pour les modèles en placage (02/12).
 - **Rien d'offert** : le devis Lafuge indique « hors accessoires ».
 
 ### Fiche technique imprimée sur le devis

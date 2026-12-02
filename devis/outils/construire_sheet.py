@@ -425,7 +425,7 @@ def onglets_lafuge(wb, ht=False):
         f.bloc("TAILLES", ["Taille", "Dimensions hors tout (m)", "Surface de jeu (m)", "Ardoise italienne", "Statut"],
                [[t, *lt.DIMENSIONS[t][:2], lt.DIMENSIONS[t][colonne_ardoise], "Actif"] for t in tailles],
                validations={"Statut": STATUTS})
-        lignes = [[m, fiche.nom, fiche.base, *[conv(v[t]) for t in tailles], "Oui" if fiche.table else "Non",
+        lignes = [[m, fiche.nom, lt.matiere_de_base(fiche.base), *[conv(v[t]) for t in tailles], "Oui" if fiche.table else "Non",
                    "Actif", None, None] for fiche in fiches for m, v in fiche.modeles.items()]
         p0, d0 = f.bloc("MODÈLES", ["Modèle", "Fiche", "Matière de base", *prix, "Version table", "Statut",
                                     "Photo détourée", "Note interne"], lignes, vides=4, formats=formats,

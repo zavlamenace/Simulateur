@@ -250,8 +250,9 @@ def test_retouches_du_26_11():
 def test_retouches_du_27_11():
     for f in L.fiches_mixte() + L.fiches_francais():
         noms = {o.nom: o for o in f.options}
-        if f.nom in {"CITY · ÉOS", "EIFFEL · ALPHA", "BEAUBOURG"}:
-            assert set(v for v in noms[L.PIET_DEM].prix.values() if v != L.NP) == {L.IMP}, f.nom
+        if f.nom in {"CITY · ÉOS", "EIFFEL · ALPHA", "BEAUBOURG", "HARMONIE NOYER", "HARMONIE ÉRABLE",
+                     "COMPÉTITION", "CHAMBORD"}:
+            assert set(v for v in noms[L.PIET_DEM].prix.values() if v != L.NP) == {L.INC}, f.nom  # 02/12
         jeux = [o.nom for o in f.options if o.groupe == L.BANDES_INIT]
         assert "Snooker" not in jeux and "Russe" not in jeux
         if f.jeu == "mixte" and f.nom in {"CHAMBORD", "COMPÉTITION"}:
@@ -278,6 +279,22 @@ def test_erable_massif_du_01_12():
     soho = next(f for f in L.fiches_mixte() if f.nom == "SOHO")
     assert L.option_bois(soho, next(e for e in soho.technique if e[0] == "Cadre")) == \
         "Chêne massif ou mélèze massif ou érable massif"
+
+
+def test_brossee_sur_chene_ou_meleze_du_02_12():
+    for f in L.fiches_mixte() + L.fiches_francais():
+        noms = {o.nom: o for o in f.options}
+        meleze = next((o for o in f.options if o.groupe == "Essence" and "mélèze" in o.nom.lower()), None)
+        if L.BROSSEE not in noms or meleze is None or all(v in (L.NP, L.IMP) for v in meleze.prix.values()):
+            continue
+        b = noms[L.BROSSEE]
+        assert meleze.nom not in b.exclut, f.nom
+        if b.necessite:
+            assert L.CHENE in b.necessite and meleze.nom in b.necessite, f.nom
+        assert "Finition brossée" in (noms.get(L.PLACAGE_ERABLE).exclut if L.PLACAGE_ERABLE in noms else "Finition brossée")
+    assert L.matiere_de_base("MDF plaqué chêne, plots inox") == "MDF plaqué chêne ou érable, plots inox"
+    assert L.matiere_de_base("MDF plaqué chêne ou érable, pieds") == "MDF plaqué chêne ou érable, pieds"
+
 
 if __name__ == "__main__":
     for nom, f in list(globals().items()):
