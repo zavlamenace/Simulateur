@@ -224,6 +224,7 @@ def retouches_26_11(fiches):
         if f.nom in MODELES_PLACAGE:
             ajouter_placage(f, tailles)
         brossee_sur_meleze(f)
+        demontage_15_12(f)
         # 26/11 : « Exclut » et « Nécessite » ne citent que des options de la fiche (contrôle des règles du Sheet).
         noms = {o.nom for o in f.options} | {o.groupe for o in f.options} | {p[1] for p in plateaux(f.jeu)}
         for o in f.options:
@@ -248,6 +249,19 @@ def brossee_sur_meleze(f):
                 o.conditions = "Nécessite le chêne massif ou le mélèze massif"
             else:
                 o.conditions = "Sur chêne ou mélèze"
+
+
+def demontage_15_12(f):
+    """15/12 : billard français, cadre démontable en option (410 €) en 2,30 m seulement, inclus au-delà, sans phrase
+    sur le devis ; Louis-Philippe et Manoir : piètement toujours démontable (inclus), mixte et français."""
+    for o in f.options:
+        if f.jeu == "français" and o.nom == CADRE_DEM:
+            o.prix = {t: (v if t == "2,30 m" or v in (NP, IMP) else INC) for t, v in o.prix.items()}
+            o.detail = ""
+            o.note = "Option en 2,30 m, inclus au-delà (15/12)"
+        if f.nom == "LOUIS-PHILIPPE · MANOIR" and o.nom == PIET_DEM:
+            o.prix = {t: (v if v in (NP, IMP) else INC) for t, v in o.prix.items()}
+            o.note = "Piètement toujours démontable (15/12)"
 
 
 def matiere_de_base(base):
@@ -1021,6 +1035,9 @@ CORRECTIONS_TTC = [
     ("mixte", "COMPÉTITION", PARCHEMIN, [1000, 1120, 1240, 1360], [1000, 1120, 1280, 1380]),
     ("mixte", "COMPÉTITION", BROSSEE, [1000, 1120, 1240, 1360], [1000, 1120, 1280, 1380]),
     ("mixte", "CHAMBORD", CHENE, [1220, 1420, 1620, 1820], [1220, 1440, 1660, 1870]),
+    # 15/12 : piètement toujours démontable (inclus) sur Louis-Philippe et Manoir (document : 410 €).
+    ("mixte", "LOUIS-PHILIPPE · MANOIR", PIET_DEM, [410], []),
+    ("français", "LOUIS-PHILIPPE · MANOIR", PIET_DEM, [410], []),
     # 02/12 : piètement démontable inclus sur les Harmonie (document : 410 €).
     ("mixte", "HARMONIE NOYER", PIET_DEM, "dans le document, absent de nos données", None),
     ("mixte", "HARMONIE ÉRABLE", PIET_DEM, "dans le document, absent de nos données", None),

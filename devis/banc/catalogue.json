@@ -7054,10 +7054,10 @@
 "Groupe": "Démontage",
 "Option": "Piètement démontable",
 "Valable pour": "Tous",
-"Prix 2,10 m": 410,
-"Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
-"Prix 2,60 m": 410,
+"Prix 2,10 m": "Inclus",
+"Prix 2,30 m": "Inclus",
+"Prix 2,40 m": "Inclus",
+"Prix 2,60 m": "Inclus",
 "Prix 2,80 m": "—",
 "Prix 10 pieds": "—",
 "Prix 12 pieds": "—",
@@ -7067,7 +7067,7 @@
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
 "Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Note interne": "Piètement toujours démontable (15/12)"
 }
 ],
 "HARMONIE NOYER": [
@@ -9071,7 +9071,7 @@
 "Option": "Cadre démontable",
 "Valable pour": "Tous",
 "Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
+"Prix 2,40 m": "Inclus",
 "Prix 2,60 m": "—",
 "Prix 2,80 m": "—",
 "Prix 3,10 m": "—",
@@ -9080,8 +9080,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -9379,7 +9379,7 @@
 "Option": "Cadre démontable",
 "Valable pour": "Tous",
 "Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
+"Prix 2,40 m": "Inclus",
 "Prix 2,60 m": "—",
 "Prix 2,80 m": "—",
 "Prix 3,10 m": "—",
@@ -9388,8 +9388,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -9704,17 +9704,17 @@
 "Option": "Cadre démontable",
 "Valable pour": "Tous",
 "Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
-"Prix 2,60 m": 410,
-"Prix 2,80 m": 410,
-"Prix 3,10 m": "Sur demande",
+"Prix 2,40 m": "Inclus",
+"Prix 2,60 m": "Inclus",
+"Prix 2,80 m": "Inclus",
+"Prix 3,10 m": "Inclus",
 "Conditions": null,
 "Nécessite": null,
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -10004,8 +10004,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -10303,17 +10303,17 @@
 "Option": "Cadre démontable",
 "Valable pour": "Tous",
 "Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
-"Prix 2,60 m": 410,
-"Prix 2,80 m": null,
-"Prix 3,10 m": "Sur demande",
+"Prix 2,40 m": "Inclus",
+"Prix 2,60 m": "Inclus",
+"Prix 2,80 m": "Inclus",
+"Prix 3,10 m": "Inclus",
 "Conditions": null,
 "Nécessite": null,
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -10620,8 +10620,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": "Ajouté le 25/11"
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -10945,8 +10945,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": "Ajouté le 25/11"
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -11219,8 +11219,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": "Ajouté le 25/11"
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -11484,17 +11484,17 @@
 "Option": "Cadre démontable",
 "Valable pour": "Tous",
 "Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
-"Prix 2,60 m": 410,
-"Prix 2,80 m": 410,
-"Prix 3,10 m": 410,
+"Prix 2,40 m": "Inclus",
+"Prix 2,60 m": "Inclus",
+"Prix 2,80 m": "Inclus",
+"Prix 3,10 m": "Inclus",
 "Conditions": null,
 "Nécessite": null,
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -11792,7 +11792,7 @@
 "Option": "Cadre démontable",
 "Valable pour": "Tous",
 "Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
+"Prix 2,40 m": "Inclus",
 "Prix 2,60 m": "—",
 "Prix 2,80 m": "—",
 "Prix 3,10 m": "—",
@@ -11801,8 +11801,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -12083,7 +12083,7 @@
 "Option": "Cadre démontable",
 "Valable pour": "Tous",
 "Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
+"Prix 2,40 m": "Inclus",
 "Prix 2,60 m": "—",
 "Prix 2,80 m": "—",
 "Prix 3,10 m": "—",
@@ -12092,15 +12092,15 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
 "Option": "Piètement démontable",
 "Valable pour": "Tous",
-"Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
+"Prix 2,30 m": "Inclus",
+"Prix 2,40 m": "Inclus",
 "Prix 2,60 m": "—",
 "Prix 2,80 m": "—",
 "Prix 3,10 m": "—",
@@ -12110,7 +12110,7 @@
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
 "Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Note interne": "Piètement toujours démontable (15/12)"
 }
 ],
 "HARMONIE NOYER": [
@@ -12247,8 +12247,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -12402,8 +12402,8 @@
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",
@@ -12667,17 +12667,17 @@
 "Option": "Cadre démontable",
 "Valable pour": "Tous",
 "Prix 2,30 m": 410,
-"Prix 2,40 m": 410,
-"Prix 2,60 m": 410,
-"Prix 2,80 m": 410,
-"Prix 3,10 m": 410,
+"Prix 2,40 m": "Inclus",
+"Prix 2,60 m": "Inclus",
+"Prix 2,80 m": "Inclus",
+"Prix 3,10 m": "Inclus",
 "Conditions": null,
 "Nécessite": null,
 "Exclut": null,
 "Choix": "Plusieurs possibles",
 "Statut": "Actif",
-"Détail imprimé sur le devis": "Pour une pièce d'accès difficile : le billard se démonte pour passer.",
-"Note interne": null
+"Détail imprimé sur le devis": null,
+"Note interne": "Option en 2,30 m, inclus au-delà (15/12)"
 },
 {
 "Groupe": "Démontage",

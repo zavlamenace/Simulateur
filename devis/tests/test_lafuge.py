@@ -296,6 +296,21 @@ def test_brossee_sur_chene_ou_meleze_du_02_12():
     assert L.matiere_de_base("MDF plaqué chêne ou érable, pieds") == "MDF plaqué chêne ou érable, pieds"
 
 
+
+def test_demontage_du_15_12():
+    for f in L.fiches_francais():
+        o = next(o for o in f.options if o.nom == L.CADRE_DEM)
+        assert o.detail == "", f.nom
+        for t, v in o.prix.items():
+            if v in (L.NP, L.IMP):
+                continue
+            assert (v == 410) if t == "2,30 m" else (v == L.INC), (f.nom, t, v)
+    for f in L.fiches_mixte() + L.fiches_francais():
+        if f.nom == "LOUIS-PHILIPPE · MANOIR":
+            p = next(o for o in f.options if o.nom == L.PIET_DEM)
+            assert set(v for v in p.prix.values() if v != L.NP) == {L.INC}
+
+
 if __name__ == "__main__":
     for nom, f in list(globals().items()):
         if nom.startswith("test_"):
