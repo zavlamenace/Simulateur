@@ -2,7 +2,7 @@
 
 Date : 17 décembre 2026.
 Matière analysée : les 11 captures et le texte copié des trois pages, fournis par Xavier.
-Limite : billards-breton.com n'est pas joignable depuis cette session. Ce qui ne se voit pas à l'écran n'est donc pas vérifié : balise title, méta-description, données structurées, nombre exact de liens, vitesse, version mobile. Les volumes de mots sont des estimations faites sur le texte copié.
+Complément : le code HTML des pages a été relevé le 17 décembre 2026 (balises, données structurées, liens, nombre de mots ; voir la section 8). Non mesurés : la vitesse et le rendu mobile.
 
 | Page | URL | Captures | Rôle apparent |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Limite : billards-breton.com n'est pas joignable depuis cette session. Ce qui ne
 
 ## 2. Page 1 : /billard-sur-mesure/billard-personnalise/ (captures 1 à 5)
 
-**Cible** : « billard personnalisé » et ses déclinaisons (billard en chêne, en noyer, en kotibé, drap vert, drap bleu…). Environ 1 800 mots.
+**Cible** : « billard personnalisé » et ses déclinaisons (billard en chêne, en noyer, en kotibé, drap vert, drap bleu…). Environ 2 400 mots du H1 au bloc « Nos conseils ».
 
 ### Déroulé
 
@@ -91,7 +91,7 @@ Limite : billards-breton.com n'est pas joignable depuis cette session. Ce qui ne
 **Cible** : la requête principale « billard sur mesure ».
 - Fil d'Ariane : « Billards Breton / Un billard fabriqué sur-mesure ».
 - H1 : « Billard sur mesure : table de billard personnalisée, parfait équilibre entre design et technique ». Il combine la requête principale et « table de billard personnalisée ».
-- Environ 1 700 mots.
+- Environ 2 200 mots du H1 au bloc « Nos conseils », FAQ et accessoires compris.
 
 ### Déroulé
 
@@ -155,12 +155,12 @@ Limite : billards-breton.com n'est pas joignable depuis cette session. Ce qui ne
 **Rôle** : page du menu.
 - Fil d'Ariane : « Billards Breton / Personnalisation ».
 - H1 : « Choisissez votre table de billard sur mesure ». Il vise la même requête que la page 2, d'où un risque que les deux pages se disputent la requête (hypothèse, invérifiable sans données de positionnement).
-- Environ 500 mots propres à la page.
+- Environ 1 000 mots du H1 au bloc « Nos conseils », dont la FAQ partagée avec la page 2.
 
 **Déroulé** : cinq blocs en zigzag, chacun avec une photo d'installation réelle, deux paragraphes et un bouton.
 1. Pool anglais (blackball) : « Nos billards pool anglais ».
 2. Américain : « Nos billards américain ».
-3. Billard personnalisé, illustré d'un Prisme au plateau en zebrano sur pieds noirs : « Créer mon billard personnalisé » (destination non vérifiable).
+3. Billard personnalisé, illustré d'un Prisme au plateau en zebrano sur pieds noirs : « Créer mon billard personnalisé », qui renvoie vers la page 2.
 4. Mixte français-américain, avec plugs et plateau dînatoire : « Nos billards mixtes ».
 5. Convertible : « Nos billards convertibles ».
 
@@ -225,3 +225,31 @@ Viennent ensuite les accessoires (queue à 49 €, jeux de billes), le showroom,
 | — | Bandes A37 toilées pour le billard français |
 | — | 7 tailles en mixte (2,10 m à 3,83 m, snooker 12 pieds) et 5 en français (jusqu'au match 3,10 m) |
 | Rien sur le règlement | Échéancier : 30 % à la commande, 30 % au lancement en fabrication, solde avant livraison |
+
+---
+
+## 8. Relevé technique (code HTML des pages, 17 décembre 2026)
+
+| | Page 1 (guide) | Page 2 (pilier) | Page 3 (menu) |
+|---|---|---|---|
+| Balise title | Personnaliser l'esthétique de son billard sur mesure | Billard sur mesure : fabrication française depuis 1852 | Personnalisation - Créez votre billard sur mesure |
+| Méta-description | Bois, coloris de drap, design personnalisé : découvrez toutes les possibilités pour créer un billard à votre image avec Billards Bréton. | Créez et personnalisez votre billard sur mesure : teinte et finition, coloris du drap, épaisseur des ardoises, chauffage thermostatique, et autres options… | Découvrez notre service de personnalisation de billards. Créez un billard unique qui reflète votre style. Contactez-nous pour en savoir plus. |
+| Hiérarchie des titres | 1 H1, 7 H2, 19 H3 : propre | 1 H1, 18 H2, aucun H3 ; les noms des accessoires sont en H2 | 1 H1, 12 H2 ; les noms des accessoires sont en H2 |
+| Données structurées | WebPage, BreadcrumbList, Organization, WebSite (Yoast) | Idem : pas de FAQPage malgré la FAQ | Idem |
+| Versions linguistiques | FR seulement | FR, EN, ES | FR, EN, ES |
+| Images (zone de contenu) | 24, dont plusieurs sans texte alternatif ou avec un texte alternatif faux | 26, textes alternatifs génériques (« Visuel Coloris Bb », « Table De Billard 4 ») | 22 |
+| Formulaire dans la page | Aucun (seulement la recherche) | Aucun | Aucun |
+| Outils | WordPress, Elementor, WPML, NitroPack (optimisation de vitesse) | Idem | Idem |
+
+**Maillage**
+- Les pages forment un ensemble de **quatre** pages, pas trois. La page 2 est le pilier : la page 1 lui envoie deux liens avec l'ancre exacte « billard sur mesure », et la page 3 un lien « Créer mon billard personnalisé ». La quatrième page, /billard-sur-mesure/billard-architecte/ (« Billards sur mesure pour architectes : nos réalisations d'exception »), présente les réalisations avec des architectes et leur méthode de collaboration ; la page 1 y renvoie.
+- La page 2 renvoie vers les catégories mixte et convertible, vers trois produits d'accessoires avec un bouton « Ajouter au panier », vers la boutique et vers le showroom.
+
+**Prix**
+- La FAQ, repliée mais présente dans le code, donne un budget de 3 800 € (pool Atlantic) à 9 000 € pour un billard neuf avec options livré en province, de 2 500 à 4 500 € en occasion, et « à partir de 14 000 € » pour le haut de gamme.
+- À titre de comparaison, Lafuge va de 5 040 € (Éos 2,10 m) à 24 000 € (Chambord 12 pieds) avant options, d'après le fichier de devis, pour un panier moyen de 8 000 €.
+
+**Appels à l'action de l'en-tête**
+- « Demander un devis » mène à /contactez-nous/.
+- « Catalogue produit » mène à /catalogue/ : un formulaire où tous les champs sont obligatoires (prénom, nom, téléphone, e-mail, rue, ville, code postal), avec un catalogue envoyé « en boîte aux lettres » ou « par e-mail ».
+- Le catalogue papier permet à Breton de récupérer l'adresse complète de prospects encore loin du devis. C'est une seconde porte d'entrée que BdF n'a pas pour Lafuge.

@@ -31,7 +31,7 @@ Rôles : la rédaction et le netlinking reviennent au freelance SEO, l'intégrat
    - Page CMS ou page catégorie dans PrestaShop 9, sachant que la page doit lister les modèles avec un prix « à partir de » ?
 2. **Cannibalisation.** Comment répartir les intentions entre la nouvelle page, /55-billards-lafuge et /content/35-billard-lafuge ? Voir le point 4.
 3. **Renforcement de la page.**
-   - Breton occupe le sujet avec 3 pages : /personnalisation/ (page du menu), /billard-sur-mesure/ (page pilier), /billard-sur-mesure/billard-personnalise/ (guide).
+   - Breton occupe le sujet avec 4 pages : /personnalisation/ (page du menu), /billard-sur-mesure/ (page pilier, title « Billard sur mesure : fabrication française depuis 1852 »), /billard-sur-mesure/billard-personnalise/ (guide) et /billard-sur-mesure/billard-architecte/ (réalisations avec des architectes). Les pages filles renvoient vers le pilier avec l'ancre exacte.
    - Toulet en a 2 : /lp-fr-billard-generale/ et /choisir-et-personnaliser-son-billard/.
    - Comment comptez-vous donner plus de force à notre page : pages satellites (essences, tailles, jeux, convertible, réalisations), maillage interne, liens externes ?
 4. **Netlinking.** Quelle stratégie de liens vers cette page : presse déco et art de vivre, architectes et décorateurs, établissements clients, revendeurs ?
