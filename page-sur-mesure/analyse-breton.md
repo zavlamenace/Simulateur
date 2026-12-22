@@ -26,7 +26,7 @@ Complément : le code HTML des pages a été relevé le 17 décembre 2026 (balis
 
 **Forme**
 - Titres en gras, fonds beiges alternés, images aux coins arrondis, alternance texte-image en zigzag.
-- Mots-clés mis en gras dans le texte (« billard personnalisé », « billard en chêne »…), points d'exclamation dans les titres (« Plus de 20 coloris de draps ! », « Améliorez vos performances ! »). Le ton est commercial plutôt que haut de gamme.
+- Mots-clés mis en gras dans le texte (« billard personnalisé », « billard en chêne »…), points d'exclamation dans les titres (« Plus de 20 coloris de draps ! », « Améliorez vos performances ! »).
 
 **Ce qui manque sur les trois pages**
 - Avis clients, note ou témoignage.
@@ -194,7 +194,7 @@ Viennent ensuite les accessoires (queue à 49 €, jeux de billes), le showroom,
 
 ## 6. Synthèse : ce que Breton fait mal, et les ouvertures pour Lafuge
 
-1. Bandeau de remise sur des pages de prestige.
+1. Bandeau « De 800 à 3 000 € de remise sur une sélection de billards d'exposition » en tête de pages qui vendent une pièce unique faite sur commande : le message de déstockage contredit celui du sur-mesure.
 2. Aucun avis, aucune note, aucun témoignage.
 3. Aucun ordre de prix visible.
 4. Aucun visage : on ne sait pas à qui l'on parle.
@@ -203,19 +203,19 @@ Viennent ensuite les accessoires (queue à 49 €, jeux de billes), le showroom,
 7. Aucune interactivité.
 8. Images hétérogènes et parfois génériques ; bug d'espace blanc.
 9. Deux pages sur la même requête, FAQ dupliquée.
-10. Accessoires d'entrée de gamme sur des pages de sur-mesure.
+10. Fin de la page pilier : un chevalet à 5 €, une queue et des billes vendus avec un bouton « Ajouter au panier ». Après une page sur des billards à plusieurs milliers d'euros, ces petits prix font retomber la valeur perçue.
 11. Fautes : « billards américain », « pallie aux les », « India Madhavi », « châtaigner », texte alternatif erroné.
-12. Ton commercial (gras, points d'exclamation) peu compatible avec une clientèle haut de gamme de 40 à 65 ans.
+12. Ton commercial plutôt que haut de gamme.
 
 ## 7. Arguments Lafuge qui dépassent Breton, d'après le fichier de devis (à valider)
 
 | Breton | Lafuge (fichier de devis du 17 décembre 2026) |
 |---|---|
 | « Plus de 20 coloris » | 32 teintes de drap : 25 en Simonis 760, 7 en Strachan 777 |
-| Système à plugs | Bandes interchangeables : un jeu de bandes complet par jeu (formulation du brevet à vérifier, voir le brief) |
+| Système à plugs | Bandes interchangeables brevetées : un jeu de bandes complet par jeu |
 | Ardoise de 20 à 60 mm | Ardoise italienne de 19 à 45 mm en mixte, jusqu'à 50 mm en français |
 | Chauffage thermostatique | Chauffage de l'ardoise dès 2,40 m en français (argument « à confirmer » dans le fichier) |
-| Échantillons à domicile | Échantillons envoyés à domicile, visio avec l'atelier, deux showrooms, visite d'atelier |
+| Échantillons à domicile | Visio avec l'atelier, deux showrooms, visite d'atelier ; échantillons sur demande, après un appel |
 | Rien sur l'accès | Cadre et piètement démontables pour les pièces difficiles d'accès |
 | — | Plots en Altuglas sur l'Arcade : le billard semble en lévitation |
 | — | Entrées de poche en cuir noir ou en cuir de couleur |
@@ -223,7 +223,7 @@ Viennent ensuite les accessoires (queue à 49 €, jeux de billes), le showroom,
 | — | Laque à la main dans la teinte RAL choisie |
 | — | Finitions patine, céruse, brossé, parchemin, bicolore |
 | — | Bandes A37 toilées pour le billard français |
-| — | 7 tailles en mixte (2,10 m à 3,83 m, snooker 12 pieds) et 5 en français (jusqu'au match 3,10 m) |
+| — | 7 tailles en mixte (2,10 m à 3,83 m ; snooker et pyramide russe en 10 et 12 pieds) et 5 en français à bandes fixes (jusqu'au match 3,10 m) |
 | Rien sur le règlement | Échéancier : 30 % à la commande, 30 % au lancement en fabrication, solde avant livraison |
 
 ---
@@ -253,3 +253,5 @@ Viennent ensuite les accessoires (queue à 49 €, jeux de billes), le showroom,
 - « Demander un devis » mène à /contactez-nous/.
 - « Catalogue produit » mène à /catalogue/ : un formulaire où tous les champs sont obligatoires (prénom, nom, téléphone, e-mail, rue, ville, code postal), avec un catalogue envoyé « en boîte aux lettres » ou « par e-mail ».
 - Le catalogue papier permet à Breton de récupérer l'adresse complète de prospects encore loin du devis. C'est une seconde porte d'entrée que BdF n'a pas pour Lafuge.
+
+**Note du 22 décembre 2026** : le budget de 3 800 € à 9 000 € cité plus haut est celui de la FAQ de Breton, pas un prix Lafuge.
