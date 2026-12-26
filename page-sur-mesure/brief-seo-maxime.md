@@ -2,7 +2,7 @@
 
 Brouillon tenu à jour avec Xavier. Version du 22 décembre 2026.
 Rôles : la rédaction et le netlinking reviennent au freelance SEO, l'intégration technique à Nukium. Billards de France fournit une version 1 (structure, textes, code de démonstration) comme base de travail.
-Documents liés : analyse-breton.md, analyse-toulet.md, structure-page.md, decisions.md, recherche-mots-cles.md.
+Documents liés : analyse-breton.md, analyse-toulet.md, analyse-montfort.md, structure-page.md, decisions.md, recherche-mots-cles.md.
 
 ## 1. Objectif de la page
 
@@ -36,7 +36,8 @@ Méthode et liste complète : recherche-mots-cles.md. Volumes et difficulté à 
 3. **Renforcement de la page.**
    - Breton occupe le sujet avec 4 pages : /personnalisation/, /billard-sur-mesure/ (page pilier, title « Billard sur mesure : fabrication française depuis 1852 »), /billard-sur-mesure/billard-personnalise/ et /billard-sur-mesure/billard-architecte/. Les pages filles renvoient vers le pilier avec l'ancre exacte.
    - Toulet en a une quinzaine : la page /lp-fr-billard-generale/ (title « Billard sur mesure fabriqué en France », indexable, dans le plan du site), la page du menu /choisir-et-personnaliser-son-billard/ qui lui envoie un lien « projet d'achat d'un billard sur mesure », neuf pages d'options et 41 études de cas.
-   - Billards Montfort a aussi une page sur le billard sur mesure : analyse à venir.
+   - Billards Montfort a une page unique, /fr/billard-sur-mesure/ (title « Billard sur mesure fabriqué en France », environ 1 970 mots, 9 H2 et 7 H3, aucune image), qui renvoie vers son configurateur, ses réalisations et sa page contact.
+   - Toulet et Montfort ont le même title : la requête « billard sur mesure fabriqué en France » est leur cible commune.
    - Quelles pages satellites créer, et dans quel ordre : réalisations, snooker sur mesure, billard français sur mesure, essences, convertible ?
 4. **Netlinking.** Quelle stratégie de liens vers cette page : presse déco et art de vivre, architectes et décorateurs, établissements clients (avec leur accord), revendeurs ? Pistes relevées dans les résultats de recherche : la liste « Billards made in France » de marques-de-france.fr (Toulet et Cornilleau y figurent), la fiche marque de Toulet sur Maison&Objet et son catalogue sur ArchiExpo.
 
@@ -111,4 +112,4 @@ Méthode et liste complète : recherche-mots-cles.md. Volumes et difficulté à 
 
 - Export Search Console (détail dans recherche-mots-cles.md).
 - Export du planificateur de mots clés Google Ads sur la liste de recherche-mots-cles.md.
-- Analyses des pages Breton (analyse-breton.md) et Toulet (analyse-toulet.md) ; Montfort à venir.
+- Analyses des pages Breton, Toulet et Montfort (analyse-breton.md, analyse-toulet.md, analyse-montfort.md).

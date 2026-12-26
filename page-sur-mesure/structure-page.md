@@ -1,7 +1,7 @@
 # Structure proposée : page « Billard sur mesure » (version 0, à valider)
 
 Date : 22 décembre 2026. Document de travail : rien n'est en production.
-Sources : analyse-breton.md, analyse-toulet.md, fichier de devis Lafuge (onglets « Lafuge mixte », « Lafuge bandes françaises fixes », « Lafuge contenus », « Livraison & montage »), décisions de Xavier (decisions.md).
+Sources : analyse-breton.md, analyse-toulet.md, analyse-montfort.md, fichier de devis Lafuge (onglets « Lafuge mixte », « Lafuge bandes françaises fixes », « Lafuge contenus », « Livraison & montage »), décisions de Xavier (decisions.md).
 
 ## 1. Principes
 
@@ -24,12 +24,13 @@ Sources : analyse-breton.md, analyse-toulet.md, fichier de devis Lafuge (onglets
 | 6 | Ce que vous personnalisez | Onglets : essences, finitions, draps, détails, plateaux, jeux | Tout est dans le fichier de devis (32 teintes de drap, laque RAL, patine, céruse, parchemin, brossé, bicolore, liserés, nacre, cuir noir ou de couleur, plots Altuglas, plateaux encastrés, verre, rallonges) | Une photo rapprochée par onglet (7) |
 | 7 | Pour les connaisseurs | Section technique, comme chez Breton | Ardoise italienne de 19 à 45 mm (jusqu'à 50 mm en français) ; châssis acier ; bandes A37 toilées et chauffage de l'ardoise en français ; Simonis 760, Strachan 777, Simonis 330 ; surfaces de jeu par taille | Confirmation du chauffage (« à confirmer » dans le fichier) (13) |
 | 8 | Réalisations | Lieux d'exception, vraies photos ; puis un paragraphe pour les architectes et décorateurs | Yacht Club de Monaco, Sheraton | Modèle, année, détails et photos de chaque réalisation ; accord de Nutshell Interior (8) |
-| 9 | Votre projet en quatre étapes | Procédé et délais, comme chez Toulet, avec deux boutons | Conception sans limite de temps ; devis détaillé (réponse sous 48 h) ; fabrication en 6 à 10 semaines ; échéancier 30 %, 30 %, solde avant livraison | Délai définitif (1) |
-| 10 | Livraison et installation | Le soin apporté, section à part entière | « Par nos équipes ou par des installateurs formés par nos soins, partout en France : acheminement jusqu'à la pièce, pose de l'ardoise, mise à niveau et réglages » | Le déroulé précis (9) |
-| 11 | L'équipe et les showrooms | Trois portraits dessinés, deux showrooms, horaires, visio | Adresse de Miribel, horaires des deux sites, numéros | Libellé du 06 (14) ; liste complète des modèles exposés à Miribel (15) ; offre Microsoft 365 (16) |
-| 12 | Avis clients | Note, nombre d'avis, trois extraits datés, lien vers la fiche Google, mention de contrôle des avis | 4,8/5 sur 21 avis | Lien de la fiche, choix des extraits (10) |
-| 13 | Questions fréquentes | Prix, délai, échéancier, billard sans salle de jeux, taille et espace, livraison et pays, entretien, échantillons, visite d'atelier | Presque tout | — |
-| 14 | Formulaire | Prise de contact courte | Champs ci-dessous (section 5) | Liste des pays (11) |
+| 9 | Votre projet en quatre étapes | Procédé et délais, comme chez Toulet, avec deux boutons | Conception sans limite de temps ; devis détaillé ; fabrication en 6 à 10 semaines ; échéancier 30 %, 30 %, solde avant livraison | Délai définitif (1) ; délai de réponse au devis à fixer (30) |
+| 10 | Avant de commander | Ce qu'il faut vérifier chez soi, comme chez Montfort : accès, poids et plancher, lumière, hauteur de jeu et d'assise, dégagement | Tableau des dégagements ; cadre et piètement démontables | Poids par taille, hauteurs, accès minimal (27 à 29) |
+| 11 | Livraison et installation | Le soin apporté, section à part entière | « Par nos équipes ou par des installateurs formés par nos soins, partout en France : acheminement jusqu'à la pièce, pose de l'ardoise, mise à niveau et réglages » | Le déroulé précis (9) |
+| 12 | L'équipe et les showrooms | Trois portraits dessinés, deux showrooms, horaires, visio | Adresse de Miribel, horaires des deux sites, numéros | Libellé du 06 (14) ; liste complète des modèles exposés à Miribel (15) ; offre Microsoft 365 (16) |
+| 13 | Avis clients | Note, nombre d'avis, trois extraits datés, lien vers la fiche Google, mention de contrôle des avis | 4,8/5 sur 21 avis | Lien de la fiche, choix des extraits (10) |
+| 14 | Questions fréquentes | Prix, délai, échéancier, billard sans salle de jeux, taille et espace, livraison et pays, entretien, échantillons, visite d'atelier | Presque tout | — |
+| 15 | Formulaire | Prise de contact courte | Champs ci-dessous (section 5) | Liste des pays (11) |
 | — | Barre fixe sur mobile | « Être rappelé » et « Appeler » | Numéros | — |
 
 Longueur visée : 2 500 à 3 000 mots, dont une partie dans les onglets et la FAQ. Breton est à environ 2 200 mots sur sa page principale, Toulet à 900 et 1 100.
@@ -130,3 +131,20 @@ Tailles proposées selon le jeu (fichier de devis) :
 | Bouton devis visible en permanence, catalogue en seconde porte | Barre fixe mobile ; catalogue à trancher (19) | — |
 | Section pour les connaisseurs | 7 | Disponible |
 | Aiguillage par jeu et par usage | 5 Questionnaire | Disponible |
+
+## 7. Reprise des forces de Toulet et de Montfort
+
+| Force | Section Lafuge |
+|---|---|
+| Toulet : prix « à partir de » sur chaque modèle | 3 Collection, 5 Résultats |
+| Toulet : quatre pictogrammes sous la promesse | 2 Réassurance |
+| Toulet : étapes avec délai, deux boutons à chaque étape | 9 Étapes, toute la page |
+| Toulet : réalisations rangées par type de lieu | 8 Réalisations |
+| Toulet : onglets d'options | 6 Personnalisation |
+| Toulet : FAQ sur le prix et la pièce de vie | 14 FAQ |
+| Montfort : hiérarchie H2 et H3 nette, URL courte | Toute la page |
+| Montfort : contraintes à vérifier avant de commander | 10 Avant de commander |
+| Montfort : relevé de la pièce et contrôle d'accès avant la commande | 9 Étapes |
+| Montfort : franchise sur ce qui est inclus ou non | 1 Ouverture, 11 Livraison, 14 FAQ |
+| Steinway : carte modèle sobre, deux actions | 3 Collection, 5 Résultats |
+| Steinway : « Pourquoi » en trois cartes | 4 Pourquoi Lafuge |

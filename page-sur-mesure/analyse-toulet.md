@@ -1,6 +1,6 @@
 # Analyse des pages « sur mesure » de Maison Toulet
 
-Date : 22 décembre 2026.
+Date : 22 décembre 2026. Voir aussi analyse-montfort.md.
 Matière analysée : les 13 captures et le texte copié des deux pages, fournis par Xavier, plus le code HTML relevé le même jour (balises, données structurées, liens, formulaire, plan du site). Non mesurés : la vitesse et le rendu mobile.
 
 | Page | URL | Captures | Rôle |
